@@ -4,8 +4,9 @@
 // @description  访问教务系统原生登录页时自动跳转到统一身份认证登录页（支持内网和WebVPN）
 // @author       raccoon
 // @homepage     https://github.com/HEMP-HMEP/HMEP-ZFsoft-TIISP-Login-To-SSO
-// @match        http://172.16.101.107/jwglxt/xtgl/login_slogin.html
-// @match        *://webvpn.hnjdzy.edu.cn/http/77726476706e69737468656265737421a1a013d2766626012e59c7fdc802/jwglxt/xtgl/login_slogin.html
+// @match        http://172.16.101.107/jwglxt/xtgl/login_slogin.html*
+// @match        *://webvpn.hnjdzy.edu.cn/http/77726476706e69737468656265737421a1a013d2766626012e59c7fdc802/jwglxt/xtgl/login_slogin.html*
+// @icon         https://cloud.zfsoft.com:6143/jwglxt/logo/favicon.ico
 // @grant        none
 // ==/UserScript==
 
