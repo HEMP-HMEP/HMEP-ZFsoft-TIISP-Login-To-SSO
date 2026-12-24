@@ -1,11 +1,11 @@
 // ==UserScript==
 // @name         湖南机电职院教务系统原生登录页跳转至统一登录界面
-// @version      1.0
-// @description  访问教务系统原生登录页时自动跳转到统一身份认证登录页（支持内网和WebVPN）
+// @version      1.0.3
+// @description  访问教务系统原生登录页时自动跳转到统一身份认证登录页（支持内网和WebVPN）；2026-12-24 适配 jw.hnjdzy.edu.cn 及对应 WebVPN 地址（http/https 均可）
 // @author       raccoon
 // @homepage     https://github.com/HEMP-HMEP/HMEP-ZFsoft-TIISP-Login-To-SSO
-// @match        http://172.16.101.107/jwglxt/xtgl/login_slogin.html*
-// @match        *://webvpn.hnjdzy.edu.cn/http/77726476706e69737468656265737421a1a013d2766626012e59c7fdc802/jwglxt/xtgl/login_slogin.html*
+// @match        *://*/jwglxt/xtgl/login_slogin.html*
+// @match        *://webvpn.hnjdzy.edu.cn/*/77726476706e69737468656265737421fae00f94293a6c4a67468ca88d1b203b/jwglxt/xtgl/login_slogin.html*
 // @icon         https://cloud.zfsoft.com:6143/jwglxt/logo/favicon.ico
 // @grant        none
 // ==/UserScript==
